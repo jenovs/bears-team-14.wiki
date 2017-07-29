@@ -24,7 +24,7 @@ slug - `this-is-a-slugged-address`
   <ContentWrapper>
     <Banner />
     <FeaturedItems>
-      <Item />
+      <ItemCard />
     </FeaturedItems>
     <SelfPromotion />
   </ContentWrapper>

@@ -13,4 +13,23 @@ Login page - `/login?next=`/
 About page = `/about/`  
 
 ---
-slug - `this-is-a-slugged-address`   
+slug - `this-is-a-slugged-address`  
+
+---
+
+## Component structure for the MainPage:
+```
+<Navbar />
+<MainPage>
+  <ContentWrapper>
+    <Banner />
+    <FeaturedItems>
+      <Item />
+    </FeaturedItems>
+    <SelfPromotion />
+  </ContentWrapper>
+</MainPage>
+<Footer />
+```
+
+ 

@@ -19,7 +19,10 @@ slug - `this-is-a-slugged-address`
 
 ## Component structure for the MainPage:
 ```
-<Navbar />
+<Header>
+  <Logo />
+  <Navbar />
+</Header>
 <MainPage>
   <ContentWrapper>
     <Banner />
